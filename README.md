@@ -19,9 +19,11 @@ A water wave that rises as you move the slider, while the clock above it counts 
 - `rememberInfiniteTransition` shifts the phase from 0° to 360° to keep the wave moving.
 - `Brush.verticalGradient` fills the water.
 
-## Use it
+## Run it
 
-The Gradle wrapper and version catalog aren't in this repository, so it doesn't build as cloned. Copy the composables from [`MainActivity.kt`](app/src/main/java/com/example/waveeffect/MainActivity.kt) into a Compose project instead.
+Clone the repository, open it in Android Studio and run the `app` configuration on a device or emulator with Android 7.0 (API 24) or later. To build from the terminal, use `./gradlew assembleDebug`.
+
+To use the code in your own project, start from [`MainActivity.kt`](app/src/main/java/com/example/waveeffect/MainActivity.kt).
 
 ## License
 
